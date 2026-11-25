@@ -37,6 +37,7 @@
               "dealrooms:create",
               "dealrooms:ai:create",
               "dealrooms:update",
+              "dealrooms:delete",
               "dealrooms:content:write",
               "dealrooms:invite",
               "crm:write",
